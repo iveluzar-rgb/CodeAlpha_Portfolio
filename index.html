@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ive Vincent Luzar — Portfolio</title>
+  <meta name="description" content="Portfolio of Ive Vincent Luzar — web designer & developer (BCA Student)." />
+
+  <!-- CSS LINK -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="site">
+    <header>
+      <div class="brand">
+        <div class="logo">IL</div>
+        <div>
+          <h1>IVE VINCENT LUZAR</h1>
+          <p class="lead">BCA student • Web designer & Beginner developer</p>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card intro reveal">
+        <h2>Hi — I build clean, responsive web pages.</h2>
+        <p style="color:var(--muted)">
+          I am a third-year BCA student at Dr. B.M.N. College (SNDT Women's University), Mumbai.
+          I love designing simple user interfaces and learning programming languages like C, PHP (basic).
+        </p>
+
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">JavaScript</span>
+        </div>
+
+        <div style="margin-top:16px">
+          <a class="btn" href="#projects">See my work</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <aside class="card contact-card reveal">
+        <div class="stat">
+          <strong>Location</strong>
+          <div style="color:var(--muted); font-size:14px">Mumbai, Maharashtra, India</div>
+        </div>
+
+        <div class="stat">
+          <strong>Email</strong>
+          <div style="color:var(--muted); font-size:14px">iveluzar@gmail.com</div>
+        </div>
+
+        <div class="stat">
+          <strong>Phone</strong>
+          <div style="color:var(--muted); font-size:14px">+91 9320932556</div>
+        </div>
+
+        <div style="margin-top:8px;">
+          <a class="btn" href="IVE VINCENT LUZAR.pdf" download>Download Resume</a>
+        </div>
+      </aside>
+    </section>
+
+    <main>
+      <section id="about" class="card reveal">
+        <h2>ABOUT</h2>
+        <p style="color:var(--muted)">
+          I am currently pursuing a Bachelor's degree in Computer Applications.
+          I enjoy Web Designing, Photography, Listening to songs.
+          I am organized, punctual and an active listener.
+          I prefer clean, accessible interfaces and like to keep learning newer tools and languages.
+        </p>
+
+        <div class="grid-2" style="margin-top:12px">
+          <div class="card">
+            <h3>EDUCATION</h3>
+            <p style="color:var(--muted)">BCA (3rd year) — Dr. B.M.N. College, SNDT Women's University</p>
+            <p style="color:var(--muted)">HSC — Thomas Baptism Junior College</p>
+          </div>
+
+          <div class="card">
+            <h3>LANGUAGES</h3>
+            <p style="color:var(--muted)">English, Hindi, Marathi</p>
+
+            <h3 style="margin-top:8px">INTERESTS</h3>
+            <p style="color:var(--muted)">Photography, Listening to Songs, Editing</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="reveal">
+        <h2>PROJECT</h2>
+
+        <div class="projects">
+          <article class="project">
+            <h3>Business E-commerce Website</h3>
+            <p>
+              Developed a responsive e-commerce website using HTML, CSS, PHP and MySQL.
+              Features: product browsing, cart, and secure checkout flow (project completed in 1 month).
+            </p>
+
+            <div class="meta">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">PHP</span>
+              <span class="pill">MySQL</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <h3>Photography Gallery</h3>
+            <p>
+              Gallery layout and responsive grid for showcasing nature photography and night sky captures.
+            </p>
+
+            <div class="meta">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <h3>Calculator UI (HTML/CSS/JS)</h3>
+            <p>A small, cute calculator with full arithmetic operations and an attractive pastel UI.</p>
+
+            <div class="meta">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+            </div>
+          </article>
+
+          <article class="project">
+            <h3>Church Website (Frontend)</h3>
+            <p>
+              Designed and developed a clean and responsive church website frontend with sections
+              like Home, Ministries, Gallery, Events, and Contact.
+            </p>
+
+            <div class="meta">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="card reveal">
+        <h2>SKILLS & TOOLS</h2>
+        <div class="skills" style="margin-top:8px">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">PHP</span>
+          <span class="skill">MySQL</span>
+          <span class="skill">XAMPP</span>
+          <span class="skill">Canva</span>
+          <span class="skill">MS Office</span>
+        </div>
+      </section>
+
+      <section id="contact" class="card reveal">
+        <h2>CONTACT</h2>
+        <p style="color:var(--muted)">
+          Want to collaborate or offer an internship?
+          Email me or call — I respond quickly to polite messages.
+        </p>
+
+        <form onsubmit="openMail(event)" style="margin-top:12px; display:grid; gap:8px; max-width:600px">
+          <input id="name" type="text" placeholder="Your name" required>
+          <input id="email" type="email" placeholder="Your email" required>
+          <textarea id="message" placeholder="Message" rows="4" required></textarea>
+
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <small>© Ive Vincent Luzar — Built with HTML • CSS • Minimal JS</small>
+    </footer>
+  </div>
+</body>
+</html>
+
+
+
+
+
